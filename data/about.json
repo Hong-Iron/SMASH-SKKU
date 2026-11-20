@@ -1,0 +1,34 @@
+{
+ "region": "서울 종로구 명륜동",
+ "nameEn": "Sungkyunkwan University",
+ "added": "2026-10-16",
+ "rank": 65,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "SNU-YEONGEON",
+   "campus": "서울대학교 연건캠퍼스",
+   "km": 1.0
+  },
+  {
+   "code": "HANSUNG",
+   "campus": "한성대학교",
+   "km": 1.6
+  },
+  {
+   "code": "BAEWHA",
+   "campus": "배화여자대학교",
+   "km": 2.5
+  },
+  {
+   "code": "SUNGSHIN",
+   "campus": "성신여자대학교 돈암수정캠퍼스",
+   "km": 2.6
+  },
+  {
+   "code": "KMU",
+   "campus": "국민대학교",
+   "km": 2.7
+  }
+ ]
+}
